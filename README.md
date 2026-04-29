@@ -104,6 +104,13 @@ flutter build ios --release
 ```
 
 ---
+## 📸 Screenshots
+
+<p float="left">
+  <img src="screenshots/Magneto1.png" width="250"/>
+  <img src="screenshots/Magneto2.png" width="250"/>
+</p>
+
 
 ## 🤝 Contributing
 
